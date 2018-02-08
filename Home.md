@@ -8,4 +8,4 @@
 * [Dynamicland](https://dynamicland.org/)
 
 ## Projects
-* [Map of Hacker Spaces] (https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
+* [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
