@@ -3,6 +3,8 @@
 * [Little Bits](https://littlebits.cc/)
 * [Kano](https://kano.me/)
 * [Osmo](https://www.playosmo.com/en/)
+* [Adafruit](https://www.adafruit.com/category/203)
+
 
 ## Tools & Technologies
 * [Dynamicland](https://dynamicland.org/)
