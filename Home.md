@@ -11,3 +11,6 @@
 
 ## Projects
 * [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
+
+## Makerspaces
+* [Curiosity Gym (Mumbai)](http://curiositygym.com/)
