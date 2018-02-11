@@ -5,9 +5,9 @@
 * [Osmo](https://www.playosmo.com/en/)
 * [Adafruit](https://www.adafruit.com/category/203)
 
-
 ## Tools & Technologies
 * [Dynamicland](https://dynamicland.org/)
+* [Scratch](https://scratch.mit.edu/)
 
 ## Projects
 * [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
