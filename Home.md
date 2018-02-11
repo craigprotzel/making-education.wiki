@@ -14,4 +14,4 @@
 
 ## Makerspaces
 * [Curiosity Gym](http://curiositygym.com/)
-* [OriginBase](https://www.originbase.com/)(Dubai)
+* [OriginBase](https://www.originbase.com/) (Dubai)
