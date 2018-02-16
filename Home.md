@@ -6,8 +6,10 @@
 * [Adafruit](https://www.adafruit.com/category/203)
 
 ## Tools & Technologies
+* [Duolingo](https://www.duolingo.com/)
 * [Dynamicland](https://dynamicland.org/)
 * [Scratch](https://scratch.mit.edu/)
+* [Google - Science Journal](https://makingscience.withgoogle.com/science-journal/features)
 
 ## Projects
 * [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
