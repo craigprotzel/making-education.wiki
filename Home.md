@@ -13,7 +13,7 @@
 
 ## Projects
 * [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
-* [M.I.T. Project Manus]
+* [M.I.T. Project Manus](http://project-manus.mit.edu/)
 
 ## Makerspaces
 * [Curiosity Gym](http://curiositygym.com/)
