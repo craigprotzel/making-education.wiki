@@ -18,3 +18,4 @@
 ## Makerspaces
 * [Curiosity Gym](http://curiositygym.com/)
 * [OriginBase](https://www.originbase.com/) (Dubai)
+* [Makerspace Playbook](https://makered.org/wp-content/uploads/2014/09/Makerspace-Playbook-Feb-2013.pdf) 
