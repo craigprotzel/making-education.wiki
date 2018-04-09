@@ -14,7 +14,7 @@
 ## Projects
 * [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
 * [M.I.T. Project Manus](http://project-manus.mit.edu/)
-* [Interactive Ikea Cook Book] (https://www.hellomagazine.com/cuisine/2017062840201/ikea-cook-this-page-cookbook/)
+* [Interactive Ikea Cook Book](https://www.hellomagazine.com/cuisine/2017062840201/ikea-cook-this-page-cookbook/)
 
 
 ## Makerspaces
