@@ -1,23 +1,28 @@
-## Kit Companies
+## Kits
 * [TechWillSaveUs](http://techwillsaveus.com/)
 * [Little Bits](https://littlebits.cc/)
 * [Kano](https://kano.me/)
 * [Osmo](https://www.playosmo.com/en/)
 * [Adafruit](https://www.adafruit.com/category/203)
+* [Google AIY - Do It Yourself AI](https://aiyprojects.withgoogle.com/)
 
 ## Tools & Technologies
 * [Duolingo](https://www.duolingo.com/)
 * [Dynamicland](https://dynamicland.org/)
 * [Scratch](https://scratch.mit.edu/)
 * [Google - Science Journal](https://makingscience.withgoogle.com/science-journal/features)
-
-## Projects
-* [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
-* [M.I.T. Project Manus](http://project-manus.mit.edu/)
-* [Interactive Ikea Cook Book](https://www.hellomagazine.com/cuisine/2017062840201/ikea-cook-this-page-cookbook/)
-
+* [Cubetto from Primo Toys](https://www.primotoys.com/)
 
 ## Makerspaces
 * [Curiosity Gym](http://curiositygym.com/)
 * [OriginBase](https://www.originbase.com/) (Dubai)
 * [Makerspace Playbook](https://makered.org/wp-content/uploads/2014/09/Makerspace-Playbook-Feb-2013.pdf) 
+
+## Curriculum
+* [LearnCloud - Rumie](https://learncloud.rumie.org/search)
+* [Teachers Pay Teachers](https://www.teacherspayteachers.com/)
+
+## Projects
+* [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
+* [M.I.T. Project Manus](http://project-manus.mit.edu/)
+* [Interactive Ikea Cook Book](https://www.hellomagazine.com/cuisine/2017062840201/ikea-cook-this-page-cookbook/)
