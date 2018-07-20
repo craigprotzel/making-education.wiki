@@ -26,3 +26,10 @@
 * [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
 * [M.I.T. Project Manus](http://project-manus.mit.edu/)
 * [Interactive Ikea Cook Book](https://www.hellomagazine.com/cuisine/2017062840201/ikea-cook-this-page-cookbook/)
+
+## EDU Programs
+* [Expressive Technology Lab @Tufts](http://extech.tufts.edu/)
+* [Transformative Learning Technologies Lab @Stanford](https://tltl.stanford.edu/)
+* [Dolce Lab @NYU - Design of Learning Collaboration & Experience](https://www.dolcelab.org/research/)
+* [CREATE Lab @NYU Steinhardt](http://create.nyu.edu/wordpress/)
+* [Games Research Lab @Columbia Teachers College](https://www.tc.columbia.edu/games-research-lab/)
