@@ -32,6 +32,7 @@
 * [Teachers Pay Teachers](https://www.teacherspayteachers.com/)
 
 ## Projects
-* [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
+* [Harvard Project Zero](http://www.pz.harvard.edu/)
 * [M.I.T. Project Manus](http://project-manus.mit.edu/)
+* [Map of Hacker Spaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces/)
 * [Interactive Ikea Cook Book](https://www.hellomagazine.com/cuisine/2017062840201/ikea-cook-this-page-cookbook/)
